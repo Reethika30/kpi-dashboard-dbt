@@ -1,0 +1,13 @@
+customer_id,customer_name,email,signup_date,region,acquisition_channel
+C001,Alice Johnson,alice@email.com,2023-01-15,Northeast,Organic
+C002,Bob Smith,bob@email.com,2023-02-20,Southeast,Paid
+C003,Carol Williams,carol@email.com,2023-03-10,West,Referral
+C004,David Brown,david@email.com,2023-04-05,Midwest,Organic
+C005,Emma Davis,emma@email.com,2023-05-12,Northeast,Paid
+C006,Frank Miller,frank@email.com,2023-06-18,Southeast,Organic
+C007,Grace Wilson,grace@email.com,2023-07-22,West,Referral
+C008,Henry Moore,henry@email.com,2023-08-30,Midwest,Paid
+C009,Ivy Taylor,ivy@email.com,2023-09-14,Northeast,Organic
+C010,Jack Anderson,jack@email.com,2023-10-01,Southeast,Referral
+C011,Karen Thomas,karen@email.com,2023-11-05,West,Paid
+C012,Leo Jackson,leo@email.com,2023-12-15,Midwest,Organic

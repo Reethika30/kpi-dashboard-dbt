@@ -1,0 +1,17 @@
+name: 'kpi_dashboard'
+version: '1.0.0'
+config-version: 2
+profile: 'snowflake_profile'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+  kpi_dashboard:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,13 @@
+transaction_id,customer_id,transaction_date,amount,transaction_type
+T001,C001,2024-01-01,79.99,subscription
+T002,C001,2024-02-01,79.99,subscription
+T003,C002,2023-03-01,29.99,subscription
+T004,C002,2023-04-01,29.99,subscription
+T005,C003,2024-01-01,79.99,subscription
+T006,C004,2023-05-01,49.99,subscription
+T007,C005,2024-01-01,29.99,subscription
+T008,C006,2024-01-01,79.99,subscription
+T009,C007,2023-08-01,49.99,subscription
+T010,C008,2024-01-01,29.99,subscription
+T011,C009,2024-01-01,79.99,subscription
+T012,C010,2024-01-01,49.99,subscription
